@@ -1,7 +1,7 @@
 package traingulo;
 
 public class Triangulo {
-    double l1, l2, l3;
+    double lado1, lado2, lado3;
     String descricao;
 
     void inicializaTriangulo(double v1, double v2, double v3, String d){
@@ -12,6 +12,6 @@ public class Triangulo {
     }
 
     double calculaPerimetro() {
-        return l1+l2+l3;
+        return lado1+lado2+lado3;
     }
 }
