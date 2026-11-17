@@ -2,7 +2,7 @@
 #include<locale.h>
 #include<stdlib.h>
 
-int main (int argv, char *argc[]){
+int main (int argc, char *argv[]){
     setlocale(LC_ALL, "Portuguese");
 
     int vet[10] = {23,43,3,4,50,6,7,8,998,10};

@@ -1,7 +1,7 @@
 #include<stdio.h>
 #include<locale.h>
 #include<stdlib.h>
-int main(int argv, char *argc[]){
+int main(int argc, char *argv[]){
     setlocale(LC_ALL, "Portuguese");
     int vet[10] = {10,20,30,40,50,60,70,80,90,100};
     float media;

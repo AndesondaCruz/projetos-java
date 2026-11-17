@@ -3,7 +3,7 @@ package tiposprimitivos;
 public class TiposPrimitivos{
     public static void main(String [] args){
         float nota = 8.5f;
-        System.out.println("A nota Ã©: " + nota); 
+        System.out.println("A nota é: " + nota); 
     }
 }
 */
@@ -13,7 +13,7 @@ public class TiposPrimitivos{
     public static void main(String [] args){
         float nota = 8.5f;
         String nome = "Andeson";
-        System.out.printf("A nota de %s Ã© %.2f \n", nome, nota); 
+        System.out.printf("A nota de %s é %.2f \n", nome, nota); 
     }
 }
 */

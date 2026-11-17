@@ -1,5 +1,5 @@
 #include<stdio.h>
-int main(int argv, char *argc[]){
+int main(int argc, char *argv[]){
 
     printf("Hello World!");
 

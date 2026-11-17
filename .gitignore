@@ -1,0 +1,11 @@
+# Binários de C
+*.o
+a.out
+
+# Saída de compilação Java
+*.class
+out/
+
+# Editores
+.vscode/
+.idea/
